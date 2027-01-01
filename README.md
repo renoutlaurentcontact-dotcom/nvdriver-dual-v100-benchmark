@@ -41,3 +41,7 @@ sha256sum -c SHA256SUMS
 [Mesures](BENCHMARKS.csv) · [Méthode](METHODOLOGY.md) · [Rapport ECC](ECC.md) · [Limites](LIMITATIONS.md) · [Provenance](PROVENANCE.md) · [Attribution et licences](LICENSE-NOTICES.md)
 
 **Statut : publication documentaire.** Ni le pilote ni des scripts de réglage matériels ne sont distribués. Ce dossier ne contient aucun binaire, aucun correctif brut ni journal privé. Les chiffres ci-dessus décrivent des essais locaux et non une qualification universelle du matériel.
+
+## Reconstruction et reproduction
+
+[Guide de reconstruction et de qualification (FR/EN)](REPRODUCTION.md) : versions exactes, modifications de source, données de compilation, paramètres et limites de reproduction.

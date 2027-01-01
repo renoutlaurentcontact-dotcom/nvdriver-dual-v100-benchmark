@@ -11,3 +11,7 @@ On a Lenovo ThinkStation P910 with two 32 GiB V100 PCIe GPUs, a local NVDriver 0
 - Three double-bit ECC/Xid 48 events were subsequently documented on GPU 1 at 1,107 MHz HBM. The retained December 31 profile uses 1,425 MHz core target / 1,053 MHz HBM on both GPUs, keeping ECC and monitoring enabled; the root cause remains undetermined.
 
 The peer-access experiment was reversible and its initial isolation settings were restored after the first short test. No instructions for weakening DMA isolation or changing voltages are distributed. This repository is documentation, not a driver release or stability certification. See the French methodology and source attribution.
+
+## Reconstruction and reproduction
+
+[Reconstruction and qualification guide (FR/EN)](REPRODUCTION.md): exact versions, source changes, build settings, runtime configuration and reproducibility limits.
