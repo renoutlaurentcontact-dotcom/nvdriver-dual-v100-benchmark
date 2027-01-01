@@ -1,0 +1,3 @@
+reader_gpu,remote_gpu,bytes,passes,median_GB_per_s,measurement
+1,2,8388608,7,9.828,read_transform_local_write_sync
+2,1,8388608,7,9.800,read_transform_local_write_sync

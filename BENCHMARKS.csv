@@ -1,0 +1,5 @@
+gpu,kernel,reference_core_mhz,candidate_core_mhz,hbm_mhz,reference_ms,short_24s_ms,long_75s_ms
+1,FMA,1290,1425,1107,3.6188,3.2778,3.2788
+1,MMA,1290,1425,1107,3.7929,3.4345,3.4355
+2,FMA,1290,1425,1107,3.6168,3.2757,3.2757
+2,MMA,1290,1425,1107,3.7929,3.4335,3.4345
